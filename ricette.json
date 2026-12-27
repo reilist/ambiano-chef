@@ -2218,6 +2218,33 @@
       "Mescola bene con le mani per ottenere un impasto omogeneo e forma degli hamburger da circa 120 g l'uno (spessore uniforme) aiutandoti con un coppapasta su quadrati di carta forno.",
       "Adagia gli hamburger nella griglia della friggitrice senza sovrapporli (sfilando la carta forno) e cuoci a 200 °C per 10 minuti, girandoli a metà cottura."
     ]
+  },
+    {
+    "id": "pollo_06",
+    "nome": "Cosce di pollo al limone e rosmarino",
+    "ingrediente_chiave": "Cosce di pollo al limone",
+    "programma": "Pollo",
+    "peso_base_g": 800,
+    "peso_max_g": 1400,
+    "temp_c": 200,
+    "tempo_base_min": 25,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {"nome": "Limoni (succo e scorza)", "qta": 2, "unita": "pz"},
+      {"nome": "Olio EVO", "qta": 40, "unita": "ml"},
+      {"nome": "Aglio tritato", "qta": 2, "unita": "spicchi"},
+      {"nome": "Rosmarino tritato", "qta": 5, "unita": "g"},
+      {"nome": "Paprika dolce", "qta": 4, "unita": "g"},
+      {"nome": "Sale fino", "qta": 8, "unita": "g"},
+      {"nome": "Pepe nero", "qta": 2, "unita": "g"}
+    ],
+    "procedura": [
+      "Mescola in una ciotola scorza e succo dei limoni, olio EVO, aglio e rosmarino tritati, paprika dolce, sale e pepe.",
+      "Massaggia bene le cosce di pollo con la marinatura, copri con pellicola e lascia riposare in frigo per 30 minuti (poi tienile 10 minuti a temperatura ambiente prima di cuocere).",
+      "Preriscalda la friggitrice a 200 °C, disponi le cosce sulla griglia senza sovrapporle (tenendo da parte il fondo della marinatura) e cuoci per 13 minuti.",
+      "Gira le cosce, spennellale con la marinatura tenuta da parte e cuoci a 200 °C per altri 12 minuti fino a doratura."
+    ]
   }
+
 
 ]
