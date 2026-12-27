@@ -1578,7 +1578,7 @@
       "Scalda a 160 °C per 3-4 minuti: tornerà fragrante come appena sfornato."
     ]
   },
-  {
+{
     "id": "carne_07",
     "nome": "Arista di maiale succosa alle erbe",
     "ingrediente_chiave": "Arista di maiale",
@@ -2194,5 +2194,30 @@
       "Disponi sulla griglia senza sovrapporle.",
       "Avvia il programma Essiccazione a 60 °C per 6 ore (360 min)."
     ]
+  },
+  {
+    "id": "carne_09",
+    "nome": "Hamburger fatti in casa al timo e Grana",
+    "ingrediente_chiave": "Carne macinata per hamburger",
+    "programma": "Carne / Bistecca",
+    "peso_base_g": 480,
+    "peso_max_g": 960,
+    "temp_c": 200,
+    "tempo_base_min": 10,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {"nome": "di cui Manzo macinato", "qta": 350, "unita": "g"},
+      {"nome": "di cui Maiale macinato", "qta": 130, "unita": "g"},
+      {"nome": "Grana Padano DOP grattugiato", "qta": 20, "unita": "g"},
+      {"nome": "Timo fresco o secco", "qta": 2, "unita": "g"},
+      {"nome": "Sale fino", "qta": 5, "unita": "g"},
+      {"nome": "Pepe nero", "qta": 2, "unita": "g"}
+    ],
+    "procedura": [
+      "Unisci in una ciotola la carne macinata di manzo e di maiale, poi aggiungi sale, pepe, Grana Padano grattugiato e timo.",
+      "Mescola bene con le mani per ottenere un impasto omogeneo e forma degli hamburger da circa 120 g l'uno (spessore uniforme) aiutandoti con un coppapasta su quadrati di carta forno.",
+      "Adagia gli hamburger nella griglia della friggitrice senza sovrapporli (sfilando la carta forno) e cuoci a 200 °C per 10 minuti, girandoli a metà cottura."
+    ]
   }
+
 ]
