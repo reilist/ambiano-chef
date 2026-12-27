@@ -1577,5 +1577,622 @@
       "Inumidisci leggermente la crosta del pane con le dita bagnate d'acqua.",
       "Scalda a 160 °C per 3-4 minuti: tornerà fragrante come appena sfornato."
     ]
+  },
+  {
+    "id": "carne_07",
+    "nome": "Arista di maiale succosa alle erbe",
+    "ingrediente_chiave": "Arista di maiale",
+    "programma": "Carne / Bistecca",
+    "peso_base_g": 600,
+    "peso_max_g": 1200,
+    "temp_c": 175,
+    "tempo_base_min": 28,
+    "coeff_tempo": 0.35,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 15,
+        "unita": "ml"
+      },
+      {
+        "nome": "Rosmarino e salvia tritati",
+        "qta": 5,
+        "unita": "g"
+      },
+      {
+        "nome": "Aglio in polvere",
+        "qta": 2,
+        "unita": "g"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 6,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Massaggia il pezzo intero di arista con olio, sale, aglio e trito di erbe aromatiche.",
+      "Preriscalda la friggitrice 3 minuti, inserisci l'arista e cuoci a 175 °C girandola a metà tempo.",
+      "Avvolgila nella carta stagnola per 8 minuti prima di tagliarla a fette sottili così resta morbidissima."
+    ]
+  },
+  {
+    "id": "pollo_05",
+    "nome": "Nuggets di pollo fatti in casa",
+    "ingrediente_chiave": "Bocconcini di pollo",
+    "programma": "Pollo",
+    "peso_base_g": 400,
+    "peso_max_g": 800,
+    "temp_c": 195,
+    "tempo_base_min": 12,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Corn flakes sbriciolati o pangrattato",
+        "qta": 60,
+        "unita": "g"
+      },
+      {
+        "nome": "Uova",
+        "qta": 1,
+        "unita": "pz"
+      },
+      {
+        "nome": "Olio EVO spray",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 4,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia il petto di pollo a bocconcini regolari, passali nell'uovo sbattuto con sale e poi nei corn flakes tritati.",
+      "Disponi sulla griglia senza sovrapporli e spruzza d'olio.",
+      "Cuoci a 195 °C scuotendo il cestello a metà cottura."
+    ]
+  },
+  {
+    "id": "carne_08",
+    "nome": "Involtini di tacchino prosciutto e scamorza",
+    "ingrediente_chiave": "Fettine di tacchino",
+    "programma": "Pollo",
+    "peso_base_g": 350,
+    "peso_max_g": 700,
+    "temp_c": 180,
+    "tempo_base_min": 13,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Prosciutto cotto",
+        "qta": 60,
+        "unita": "g"
+      },
+      {
+        "nome": "Scamorza a fettine",
+        "qta": 60,
+        "unita": "g"
+      },
+      {
+        "nome": "Pangrattato",
+        "qta": 30,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Farcisci ogni fettina di tacchino con prosciutto e scamorza, arrotola e ferma con uno stecchino.",
+      "Spennella con olio e passa nel pangrattato salato.",
+      "Cuoci a 180 °C girando gli involtini a metà tempo."
+    ]
+  },
+  {
+    "id": "pesce_08",
+    "nome": "Spiedini di calamari e gamberi gratinati",
+    "ingrediente_chiave": "Spiedini di pesce",
+    "programma": "Gamberetti",
+    "peso_base_g": 350,
+    "peso_max_g": 700,
+    "temp_c": 185,
+    "tempo_base_min": 10,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Pangrattato",
+        "qta": 30,
+        "unita": "g"
+      },
+      {
+        "nome": "Prezzemolo tritato",
+        "qta": 4,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO",
+        "qta": 12,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Passa gli spiedini nell'olio e poi nel pangrattato mescolato con prezzemolo e sale.",
+      "Disponi sulla griglia ben distanziati.",
+      "Cuoci a 185 °C girandoli a metà cottura."
+    ]
+  },
+  {
+    "id": "pesce_09",
+    "nome": "Trancio di pesce spada alla mediterranea",
+    "ingrediente_chiave": "Pesce spada",
+    "programma": "Pesce",
+    "peso_base_g": 300,
+    "peso_max_g": 650,
+    "temp_c": 180,
+    "tempo_base_min": 10,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Pomodorini tagliati a metà",
+        "qta": 80,
+        "unita": "g"
+      },
+      {
+        "nome": "Olive taggiasche",
+        "qta": 20,
+        "unita": "g"
+      },
+      {
+        "nome": "Origano e olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Adagia le fette di pesce spada su un foglio di carta forno forata nella griglia.",
+      "Copri con pomodorini, olive, origano, sale e un filo d'olio.",
+      "Cuoci a 180 °C senza girare per mantenerlo morbido."
+    ]
+  },
+  {
+    "id": "verdure_08",
+    "nome": "Melanzane a funghetto veloci",
+    "ingrediente_chiave": "Melanzane",
+    "programma": "Verdure",
+    "peso_base_g": 400,
+    "peso_max_g": 850,
+    "temp_c": 185,
+    "tempo_base_min": 16,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Pomodorini datterini",
+        "qta": 120,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO",
+        "qta": 15,
+        "unita": "ml"
+      },
+      {
+        "nome": "Basilico fresco",
+        "qta": 4,
+        "unita": "g"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 4,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia le melanzane a cubetti e condiscile con olio e sale. Cuoci a 185 °C per 10 minuti scuotendo a metà.",
+      "Aggiungi i pomodorini tagliati in quarti e prosegui per altri 6 minuti.",
+      "Profuma con basilico fresco appena sfornate."
+    ]
+  },
+  {
+    "id": "verdure_09",
+    "nome": "Carote glassate al miele e timo",
+    "ingrediente_chiave": "Carote",
+    "programma": "Verdure",
+    "peso_base_g": 350,
+    "peso_max_g": 800,
+    "temp_c": 185,
+    "tempo_base_min": 15,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Miele millefiori",
+        "qta": 12,
+        "unita": "g"
+      },
+      {
+        "nome": "Timo e sale fino",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia le carote pelate a bastoncini regolari.",
+      "Mescolale con olio, miele, timo e sale.",
+      "Cuoci a 185 °C scuotendo il cestello ogni 5 minuti."
+    ]
+  },
+  {
+    "id": "verdure_10",
+    "nome": "Cavoletti di Bruxelles croccanti",
+    "ingrediente_chiave": "Cavoletti di Bruxelles",
+    "programma": "Verdure",
+    "peso_base_g": 350,
+    "peso_max_g": 800,
+    "temp_c": 185,
+    "tempo_base_min": 14,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 12,
+        "unita": "ml"
+      },
+      {
+        "nome": "Aceto balsamico (a fine cottura)",
+        "qta": 8,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Elimina la base dei cavoletti e tagliali a metà.",
+      "Condisci con olio e sale, poi cuoci a 185 °C scuotendo a metà tempo.",
+      "Condisci con qualche goccia di aceto balsamico prima di servire."
+    ]
+  },
+  {
+    "id": "patate_03",
+    "nome": "Patate dolci (batate) croccanti alla paprika",
+    "ingrediente_chiave": "Patate dolci",
+    "programma": "Patatine fritte",
+    "peso_base_g": 450,
+    "peso_max_g": 950,
+    "temp_c": 190,
+    "tempo_base_min": 18,
+    "coeff_tempo": 0.35,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 12,
+        "unita": "ml"
+      },
+      {
+        "nome": "Amido di mais (maizena)",
+        "qta": 8,
+        "unita": "g"
+      },
+      {
+        "nome": "Paprika dolce e sale",
+        "qta": 5,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia le patate dolci a bastoncini e spolverale con l'amido di mais per renderle croccanti.",
+      "Condisci con olio, paprika e sale.",
+      "Cuoci a 190 °C scuotendo il cestello a metà cottura."
+    ]
+  },
+  {
+    "id": "snack_09",
+    "nome": "Bastoncini di polenta fritta ad aria",
+    "ingrediente_chiave": "Polenta pronta",
+    "programma": "Patatine fritte",
+    "peso_base_g": 400,
+    "peso_max_g": 800,
+    "temp_c": 200,
+    "tempo_base_min": 14,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Rosmarino e sale fino",
+        "qta": 4,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia il panetto di polenta soda a bastoncini spessi circa 1,5 cm.",
+      "Spennella con olio, sala e aggiungi rosmarino tritato.",
+      "Cuoci a 200 °C girando a metà tempo finché si forma una crosticina dorata."
+    ]
+  },
+  {
+    "id": "snack_10",
+    "nome": "Burger vegetali di zucchine e feta",
+    "ingrediente_chiave": "Zucchine per burger",
+    "programma": "Verdure",
+    "peso_base_g": 300,
+    "peso_max_g": 600,
+    "temp_c": 185,
+    "tempo_base_min": 14,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Formaggio feta sbriciolato",
+        "qta": 100,
+        "unita": "g"
+      },
+      {
+        "nome": "Uova",
+        "qta": 1,
+        "unita": "pz"
+      },
+      {
+        "nome": "Pangrattato",
+        "qta": 50,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO spray",
+        "qta": 5,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Grattugia le zucchine, strizzale benissimo in un canovaccio e mescolale con feta, uovo e pangrattato.",
+      "Forma dei burger schiacciati, adagiali su carta forno forata e spruzza d'olio.",
+      "Cuoci a 185 °C girandoli delicatamente dopo 8 minuti."
+    ]
+  },
+  {
+    "id": "snack_11",
+    "nome": "Panzerotti o Calzoni ripieni",
+    "ingrediente_chiave": "Impasto panzerotti",
+    "programma": "Pizza",
+    "peso_base_g": 300,
+    "peso_max_g": 600,
+    "temp_c": 190,
+    "tempo_base_min": 12,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Passata di pomodoro condita",
+        "qta": 60,
+        "unita": "g"
+      },
+      {
+        "nome": "Mozzarella ben asciutta",
+        "qta": 80,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Farcisci i dischi di pasta con pomodoro e mozzarella, richiudi a mezzaluna sigillando bene i bordi.",
+      "Spennella la superficie con olio EVO.",
+      "Cuoci a 190 °C girandoli a metà cottura."
+    ]
+  },
+  {
+    "id": "pizza_04",
+    "nome": "Piadina romagnola farcita croccante",
+    "ingrediente_chiave": "Piadina",
+    "programma": "Pizza",
+    "peso_base_g": 120,
+    "peso_max_g": 240,
+    "temp_c": 180,
+    "tempo_base_min": 5,
+    "coeff_tempo": 0.15,
+    "ingredienti_secondari": [
+      {
+        "nome": "Prosciutto crudo o cotto",
+        "qta": 50,
+        "unita": "g"
+      },
+      {
+        "nome": "Formaggio morbido o squacquerone",
+        "qta": 50,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Farcisci metà piadina, piegala a mezzaluna e fermala con uno stecchino.",
+      "Cuoci a 180 °C girandola dopo 3 minuti."
+    ]
+  },
+  {
+    "id": "dolci_07",
+    "nome": "Crumble di mele e avena",
+    "ingrediente_chiave": "Mele per crumble",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 300,
+    "peso_max_g": 600,
+    "temp_c": 170,
+    "tempo_base_min": 16,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Fiocchi d'avena",
+        "qta": 50,
+        "unita": "g"
+      },
+      {
+        "nome": "Farina 00",
+        "qta": 40,
+        "unita": "g"
+      },
+      {
+        "nome": "Burro freddo a cubetti",
+        "qta": 40,
+        "unita": "g"
+      },
+      {
+        "nome": "Zucchero di canna e cannella",
+        "qta": 35,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia le mele a cubetti, mescolale con metà zucchero e cannella e mettile sul fondo di una pirofila adatta al cestello.",
+      "Sbriciola con le dita burro, farina, avena e zucchero rimanente sopra le mele.",
+      "Cuoci a 170 °C finché la superficie è dorata e croccante."
+    ]
+  },
+  {
+    "id": "dolci_08",
+    "nome": "Ciambelline soffici allo yogurt",
+    "ingrediente_chiave": "Farina per ciambelline",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 150,
+    "peso_max_g": 250,
+    "temp_c": 160,
+    "tempo_base_min": 13,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Yogurt bianco",
+        "qta": 125,
+        "unita": "g"
+      },
+      {
+        "nome": "Zucchero",
+        "qta": 70,
+        "unita": "g"
+      },
+      {
+        "nome": "Uova",
+        "qta": 1,
+        "unita": "pz"
+      },
+      {
+        "nome": "Olio di semi",
+        "qta": 40,
+        "unita": "ml"
+      },
+      {
+        "nome": "Lievito per dolci",
+        "qta": 6,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Mescola uovo, zucchero, yogurt e olio, poi aggiungi farina e lievito.",
+      "Versa negli stampini da ciambella in silicone imburrati.",
+      "Cuoci a 160 °C senza aprire nei primi 9 minuti."
+    ]
+  },
+  {
+    "id": "dolci_09",
+    "nome": "Sfogliatine alle mele e marmellata",
+    "ingrediente_chiave": "Pasta sfoglia per dolci",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 230,
+    "peso_max_g": 300,
+    "temp_c": 175,
+    "tempo_base_min": 11,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Mela a fettine sottili",
+        "qta": 120,
+        "unita": "g"
+      },
+      {
+        "nome": "Confettura di albicocche",
+        "qta": 40,
+        "unita": "g"
+      },
+      {
+        "nome": "Zucchero di canna",
+        "qta": 10,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia la pasta sfoglia in 6 rettangoli, spalma al centro un cucchiaino di marmellata e adagia le fettine di mela.",
+      "Spolvera con zucchero di canna e disponi sulla griglia.",
+      "Cuoci a 175 °C finché la sfoglia è ben gonfia e dorata."
+    ]
+  },
+  {
+    "id": "extra_05",
+    "nome": "Frutta secca tostata (Mandorle / Noci / Nocciole)",
+    "ingrediente_chiave": "Frutta secca",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 200,
+    "peso_max_g": 500,
+    "temp_c": 160,
+    "tempo_base_min": 8,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Sale fino (opzionale)",
+        "qta": 2,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Distribuisci la frutta secca sgusciata su un unico strato nella griglia.",
+      "Cuoci a 160 °C scuotendo il cestello ogni 3 minuti per tostare in modo uniforme senza bruciare."
+    ]
+  },
+  {
+    "id": "extra_06",
+    "nome": "Chips di banane essiccate",
+    "ingrediente_chiave": "Banane da essiccare",
+    "programma": "Essiccazione",
+    "peso_base_g": 250,
+    "peso_max_g": 450,
+    "temp_c": 60,
+    "tempo_base_min": 360,
+    "coeff_tempo": 0.15,
+    "ingredienti_secondari": [
+      {
+        "nome": "Succo di limone (anti-ossidazione)",
+        "qta": 10,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Taglia le banane (non troppo mature) a rondelle sottili di 2-3 mm e spennellale con poco succo di limone.",
+      "Disponi sulla griglia senza sovrapporle.",
+      "Avvia il programma Essiccazione a 60 °C per 6 ore (360 min)."
+    ]
   }
 ]
