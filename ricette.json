@@ -1,0 +1,1581 @@
+[
+  {
+    "id": "patate_01",
+    "nome": "Patatine fritte classiche (surgelate)",
+    "ingrediente_chiave": "Patatine surgelate",
+    "programma": "Patatine fritte",
+    "peso_base_g": 500,
+    "peso_max_g": 1200,
+    "temp_c": 200,
+    "tempo_base_min": 16,
+    "coeff_tempo": 0.35,
+    "ingredienti_secondari": [
+      {
+        "nome": "Sale fino (a fine cottura)",
+        "qta": 4,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Inserisci le patatine surgelate direttamente nel cestello senza scongelarle.",
+      "Cuoci a 200 °C senza aggiungere olio (sono già prefritte).",
+      "Scuoti energicamente il cestello al segnale acustico di metà cottura."
+    ]
+  },
+  {
+    "id": "patate_02",
+    "nome": "Patate fresche a spicchi croccanti",
+    "ingrediente_chiave": "Patate",
+    "programma": "Patatine fritte",
+    "peso_base_g": 600,
+    "peso_max_g": 1200,
+    "temp_c": 190,
+    "tempo_base_min": 22,
+    "coeff_tempo": 0.35,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 15,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 5,
+        "unita": "g"
+      },
+      {
+        "nome": "Rosmarino tritato",
+        "qta": 2,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia le patate a spicchi regolari e lasciale in ammollo in acqua fredda per 20 minuti per rimuovere l'amido.",
+      "Scolale e asciugale benissimo con un canovaccio pulito.",
+      "Condisci con olio, sale e rosmarino in una ciotola.",
+      "Cuoci a 190 °C scuotendo il cestello a metà cottura."
+    ]
+  },
+  {
+    "id": "snack_01",
+    "nome": "Chips di zucchine croccanti",
+    "ingrediente_chiave": "Zucchine",
+    "programma": "Verdure",
+    "peso_base_g": 300,
+    "peso_max_g": 500,
+    "temp_c": 180,
+    "tempo_base_min": 14,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Pangrattato",
+        "qta": 30,
+        "unita": "g"
+      },
+      {
+        "nome": "Parmigiano grattugiato",
+        "qta": 20,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia le zucchine a rondelle sottili di circa 3 mm.",
+      "Passale nell'olio e poi nel mix di pangrattato, parmigiano e sale.",
+      "Disponi sulla griglia su un solo strato senza sovrapporle e cuoci a 180 °C."
+    ]
+  },
+  {
+    "id": "snack_02",
+    "nome": "Olive ascolane",
+    "ingrediente_chiave": "Olive ascolane",
+    "programma": "Patatine fritte",
+    "peso_base_g": 300,
+    "peso_max_g": 800,
+    "temp_c": 190,
+    "tempo_base_min": 11,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO (spray o pennello)",
+        "qta": 5,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Spruzza leggermente le olive con olio.",
+      "Disponile ben distanziate nel cestello.",
+      "Cuoci a 190 °C scuotendo il cestello a metà cottura (aggiungi 2 min se surgelate)."
+    ]
+  },
+  {
+    "id": "snack_03",
+    "nome": "Mozzarelline impanate o Mini supplì",
+    "ingrediente_chiave": "Mozzarelline / Supplì",
+    "programma": "Patatine fritte",
+    "peso_base_g": 250,
+    "peso_max_g": 600,
+    "temp_c": 195,
+    "tempo_base_min": 9,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO spray",
+        "qta": 5,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Spruzza leggermente la panatura con olio.",
+      "Cuoci ad alta temperatura (195 °C) per dorare subito l'esterno prima che il formaggio fuoriesca.",
+      "Controlla negli ultimi 2 minuti."
+    ]
+  },
+  {
+    "id": "snack_04",
+    "nome": "Ceci croccanti speziati",
+    "ingrediente_chiave": "Ceci precotti",
+    "programma": "Verdure",
+    "peso_base_g": 250,
+    "peso_max_g": 700,
+    "temp_c": 190,
+    "tempo_base_min": 16,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Paprika dolce",
+        "qta": 3,
+        "unita": "g"
+      },
+      {
+        "nome": "Cumino in polvere",
+        "qta": 2,
+        "unita": "g"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Scola i ceci precotti e asciugali benissimo con carta assorbente.",
+      "Condisci con olio, paprika, cumino e sale.",
+      "Cuoci a 190 °C scuotendo il cestello ogni 5 minuti finché non diventano croccanti."
+    ]
+  },
+  {
+    "id": "snack_05",
+    "nome": "Bruschette al pomodoro e origano",
+    "ingrediente_chiave": "Pane casereccio",
+    "programma": "Pizza",
+    "peso_base_g": 200,
+    "peso_max_g": 400,
+    "temp_c": 180,
+    "tempo_base_min": 6,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Pomodorini datterini",
+        "qta": 150,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Origano secco",
+        "qta": 2,
+        "unita": "g"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 2,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Tosta le fette di pane nel cestello a 180 °C per 3 minuti.",
+      "Estrai, strofina con uno spicchio d'aglio e distribuisci i pomodorini conditi con olio, sale e origano.",
+      "Rimetti in friggitrice per altri 2-3 minuti."
+    ]
+  },
+  {
+    "id": "snack_06",
+    "nome": "Involtini primavera",
+    "ingrediente_chiave": "Involtini primavera",
+    "programma": "Patatine fritte",
+    "peso_base_g": 300,
+    "peso_max_g": 700,
+    "temp_c": 190,
+    "tempo_base_min": 11,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio di semi o EVO",
+        "qta": 5,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Spennella gli involtini con un velo d'olio.",
+      "Disponi sulla griglia ben distanziati.",
+      "Cuoci a 190 °C girandoli a metà cottura."
+    ]
+  },
+  {
+    "id": "snack_07",
+    "nome": "Anelli di cipolla pastellati",
+    "ingrediente_chiave": "Anelli di cipolla",
+    "programma": "Patatine fritte",
+    "peso_base_g": 300,
+    "peso_max_g": 650,
+    "temp_c": 190,
+    "tempo_base_min": 10,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO spray (opzionale)",
+        "qta": 3,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Disponi gli anelli surgelati su un unico strato.",
+      "Cuoci a 190 °C scuotendo il cestello dopo 5 minuti."
+    ]
+  },
+  {
+    "id": "snack_08",
+    "nome": "Castagne arrosto",
+    "ingrediente_chiave": "Castagne",
+    "programma": "Verdure",
+    "peso_base_g": 400,
+    "peso_max_g": 900,
+    "temp_c": 200,
+    "tempo_base_min": 16,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Acqua tiepida per ammollo",
+        "qta": 500,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Incidi la buccia delle castagne sul lato bombato e lasciale in ammollo in acqua tiepida per 30 minuti.",
+      "Asciugale e disponile nel cestello a 200 °C scuotendole a metà tempo.",
+      "Avvolgile in un canovaccio umido per 5 minuti appena cotte per sbucciarle facilmente."
+    ]
+  },
+  {
+    "id": "pollo_01",
+    "nome": "Cosce / Fusi di pollo croccanti alla paprika",
+    "ingrediente_chiave": "Cosce di pollo",
+    "programma": "Pollo",
+    "peso_base_g": 500,
+    "peso_max_g": 1100,
+    "temp_c": 190,
+    "tempo_base_min": 24,
+    "coeff_tempo": 0.35,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Paprika dolce",
+        "qta": 4,
+        "unita": "g"
+      },
+      {
+        "nome": "Aglio in polvere",
+        "qta": 2,
+        "unita": "g"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 4,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Massaggia le cosce di pollo con olio, paprika, aglio e sale.",
+      "Disponi sulla griglia senza sovrapporle.",
+      "Cuoci a 190 °C girandole a metà tempo per dorare entrambi i lati."
+    ]
+  },
+  {
+    "id": "pollo_02",
+    "nome": "Alette di pollo glassate BBQ",
+    "ingrediente_chiave": "Alette di pollo",
+    "programma": "Pollo",
+    "peso_base_g": 500,
+    "peso_max_g": 1000,
+    "temp_c": 195,
+    "tempo_base_min": 20,
+    "coeff_tempo": 0.35,
+    "ingredienti_secondari": [
+      {
+        "nome": "Salsa Barbecue",
+        "qta": 30,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO",
+        "qta": 5,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 4,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Ungi e sala le alette, poi cuocile a 195 °C per i primi 15 minuti girandole a metà.",
+      "Estrai il cestello, spennella abbondantemente con la salsa BBQ.",
+      "Prosegui la cottura per gli ultimi 4-5 minuti per caramellare la glassa."
+    ]
+  },
+  {
+    "id": "pollo_03",
+    "nome": "Petto di pollo succoso alle erbe",
+    "ingrediente_chiave": "Petto di pollo",
+    "programma": "Pollo",
+    "peso_base_g": 300,
+    "peso_max_g": 800,
+    "temp_c": 180,
+    "tempo_base_min": 13,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Erbe aromatiche miste",
+        "qta": 3,
+        "unita": "g"
+      },
+      {
+        "nome": "Succo di limone",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Batti leggermente le fette di petto di pollo per renderle dello stesso spessore.",
+      "Marina per 10 minuti con olio, limone, erbe e sale.",
+      "Cuoci a 180 °C girando a metà cottura senza superare i tempi per mantenerlo morbido."
+    ]
+  },
+  {
+    "id": "pollo_04",
+    "nome": "Cotolette di pollo impanate",
+    "ingrediente_chiave": "Fettine di pollo",
+    "programma": "Pollo",
+    "peso_base_g": 400,
+    "peso_max_g": 750,
+    "temp_c": 185,
+    "tempo_base_min": 13,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Uova",
+        "qta": 1,
+        "unita": "pz"
+      },
+      {
+        "nome": "Pangrattato",
+        "qta": 60,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO spray",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 4,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Passa le fettine nell'uovo sbattuto salato e poi nel pangrattato pressando bene.",
+      "Disponi sulla griglia senza sovrapporle e spruzza d'olio.",
+      "Cuoci a 185 °C girandole a metà cottura."
+    ]
+  },
+  {
+    "id": "carne_01",
+    "nome": "Polpette di manzo morbide",
+    "ingrediente_chiave": "Carne macinata",
+    "programma": "Carne / Bistecca",
+    "peso_base_g": 400,
+    "peso_max_g": 900,
+    "temp_c": 180,
+    "tempo_base_min": 14,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Uova",
+        "qta": 1,
+        "unita": "pz"
+      },
+      {
+        "nome": "Parmigiano grattugiato",
+        "qta": 40,
+        "unita": "g"
+      },
+      {
+        "nome": "Pangrattato",
+        "qta": 30,
+        "unita": "g"
+      },
+      {
+        "nome": "Prezzemolo tritato",
+        "qta": 5,
+        "unita": "g"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 4,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Impasta tutti gli ingredienti in una ciotola fino a ottenere un composto omogeneo.",
+      "Forma polpette da circa 35-40 g e disponile sulla griglia.",
+      "Cuoci a 180 °C scuotendo delicatamente il cestello a metà cottura."
+    ]
+  },
+  {
+    "id": "carne_02",
+    "nome": "Hamburger di manzo",
+    "ingrediente_chiave": "Hamburger",
+    "programma": "Carne / Bistecca",
+    "peso_base_g": 350,
+    "peso_max_g": 750,
+    "temp_c": 190,
+    "tempo_base_min": 11,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      },
+      {
+        "nome": "Pepe nero",
+        "qta": 1,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Preriscalda la friggitrice a 190 °C per 3 minuti.",
+      "Inserisci gli hamburger sulla griglia e cuoci per 6 minuti.",
+      "Girali, sala e completa la cottura per altri 5 minuti."
+    ]
+  },
+  {
+    "id": "carne_03",
+    "nome": "Tagliata di manzo al rosmarino",
+    "ingrediente_chiave": "Bistecca / Entrecote",
+    "programma": "Carne / Bistecca",
+    "peso_base_g": 300,
+    "peso_max_g": 700,
+    "temp_c": 200,
+    "tempo_base_min": 8,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Rosmarino",
+        "qta": 3,
+        "unita": "g"
+      },
+      {
+        "nome": "Sale grosso o fiocchi",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Preriscalda la Ambiano a 200 °C per 4 minuti.",
+      "Spennella la bistecca con olio e cuoci 4 minuti per lato (cottura media).",
+      "Fai riposare la carne 3 minuti su un tagliere prima di scalopparla e salarla."
+    ]
+  },
+  {
+    "id": "carne_04",
+    "nome": "Salsicce di suino dorate",
+    "ingrediente_chiave": "Salsicce",
+    "programma": "Carne / Bistecca",
+    "peso_base_g": 400,
+    "peso_max_g": 1000,
+    "temp_c": 180,
+    "tempo_base_min": 14,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Rosmarino (opzionale)",
+        "qta": 2,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Bucherella leggermente le salsicce con uno stecchino.",
+      "Disponi sulla griglia (il grasso in eccesso colerà sul fondo).",
+      "Cuoci a 180 °C girandole a metà cottura."
+    ]
+  },
+  {
+    "id": "carne_05",
+    "nome": "Costine o Braciole di maiale speziate",
+    "ingrediente_chiave": "Costine di maiale",
+    "programma": "Carne / Bistecca",
+    "peso_base_g": 500,
+    "peso_max_g": 1100,
+    "temp_c": 180,
+    "tempo_base_min": 20,
+    "coeff_tempo": 0.35,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Paprika e spezie arrosto",
+        "qta": 6,
+        "unita": "g"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 5,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Massaggia la carne con olio, sale e mix di spezie.",
+      "Disponi nel cestello senza sovrapporre i pezzi.",
+      "Cuoci a 180 °C girando a metà tempo."
+    ]
+  },
+  {
+    "id": "carne_06",
+    "nome": "Spiedini misti carne e peperoni",
+    "ingrediente_chiave": "Spiedini",
+    "programma": "Carne / Bistecca",
+    "peso_base_g": 450,
+    "peso_max_g": 900,
+    "temp_c": 185,
+    "tempo_base_min": 15,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 4,
+        "unita": "g"
+      },
+      {
+        "nome": "Pepe nero",
+        "qta": 1,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Spennella gli spiedini con olio, sale e pepe.",
+      "Disponili ben distanziati sulla griglia (accorcia gli stecchi se troppo lunghi).",
+      "Cuoci a 185 °C girandoli a metà cottura."
+    ]
+  },
+  {
+    "id": "pesce_01",
+    "nome": "Filetto di salmone in crosta croccante",
+    "ingrediente_chiave": "Salmone",
+    "programma": "Pesce",
+    "peso_base_g": 300,
+    "peso_max_g": 750,
+    "temp_c": 180,
+    "tempo_base_min": 11,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Senape delicata",
+        "qta": 10,
+        "unita": "g"
+      },
+      {
+        "nome": "Pangrattato",
+        "qta": 20,
+        "unita": "g"
+      },
+      {
+        "nome": "Erbe aromatiche tritate",
+        "qta": 3,
+        "unita": "g"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 2,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Appoggia i tranci di salmone sulla griglia con la pelle rivolta verso il basso.",
+      "Spalma un velo di senape sulla superficie e copri con pangrattato, erbe e sale.",
+      "Cuoci a 180 °C senza girarli: resteranno morbidissimi dentro."
+    ]
+  },
+  {
+    "id": "pesce_02",
+    "nome": "Filetto di merluzzo o nasello gratinato",
+    "ingrediente_chiave": "Merluzzo",
+    "programma": "Pesce",
+    "peso_base_g": 300,
+    "peso_max_g": 700,
+    "temp_c": 180,
+    "tempo_base_min": 11,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Pangrattato",
+        "qta": 25,
+        "unita": "g"
+      },
+      {
+        "nome": "Prezzemolo tritato",
+        "qta": 4,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Tampona i filetti con carta assorbente e adagiali su un foglio di carta forno forata.",
+      "Copri con il mix di pangrattato, prezzemolo, scorza di limone, sale e olio.",
+      "Cuoci a 180 °C senza girare il pesce."
+    ]
+  },
+  {
+    "id": "pesce_03",
+    "nome": "Gamberoni arrosto aglio e limone",
+    "ingrediente_chiave": "Gamberoni",
+    "programma": "Gamberetti",
+    "peso_base_g": 300,
+    "peso_max_g": 800,
+    "temp_c": 180,
+    "tempo_base_min": 8,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Succo di limone",
+        "qta": 15,
+        "unita": "ml"
+      },
+      {
+        "nome": "Prezzemolo tritato",
+        "qta": 4,
+        "unita": "g"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Marina i gamberoni puliti per 10 minuti con olio, limone, prezzemolo e sale.",
+      "Disponili nel cestello su un solo strato.",
+      "Cuoci a 180 °C girandoli a metà tempo."
+    ]
+  },
+  {
+    "id": "pesce_04",
+    "nome": "Anelli di calamari dorati",
+    "ingrediente_chiave": "Calamari",
+    "programma": "Pesce",
+    "peso_base_g": 300,
+    "peso_max_g": 650,
+    "temp_c": 190,
+    "tempo_base_min": 9,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Semola rimacinata",
+        "qta": 40,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO spray",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Asciuga benissimo gli anelli di calamari e passali nella semola rimacinata.",
+      "Setaccia l'eccesso di farina, disponi nel cestello e spruzza d'olio.",
+      "Cuoci a 190 °C scuotendo il cestello dopo 5 minuti, poi sala."
+    ]
+  },
+  {
+    "id": "pesce_05",
+    "nome": "Orata o Branzino intero alle erbe",
+    "ingrediente_chiave": "Orata / Branzino",
+    "programma": "Pesce",
+    "peso_base_g": 400,
+    "peso_max_g": 800,
+    "temp_c": 180,
+    "tempo_base_min": 16,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Limone a fettine",
+        "qta": 20,
+        "unita": "g"
+      },
+      {
+        "nome": "Rosmarino",
+        "qta": 3,
+        "unita": "g"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 4,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Farcisci la pancia del pesce pulito con fettine di limone, rosmarino e un pizzico di sale.",
+      "Ungi leggermente la pelle con olio.",
+      "Cuoci a 180 °C (per i soli filetti riduci il tempo a 10 minuti)."
+    ]
+  },
+  {
+    "id": "pesce_06",
+    "nome": "Bastoncini di pesce surgelati",
+    "ingrediente_chiave": "Bastoncini di pesce",
+    "programma": "Pesce",
+    "peso_base_g": 250,
+    "peso_max_g": 600,
+    "temp_c": 190,
+    "tempo_base_min": 11,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [],
+    "procedura": [
+      "Disponi i bastoncini ancora surgelati ben distanziati sulla griglia.",
+      "Cuoci a 190 °C senza aggiungere olio, girandoli a metà cottura."
+    ]
+  },
+  {
+    "id": "pesce_07",
+    "nome": "Polpette di tonno e patate",
+    "ingrediente_chiave": "Tonno sott'olio",
+    "programma": "Pesce",
+    "peso_base_g": 160,
+    "peso_max_g": 400,
+    "temp_c": 185,
+    "tempo_base_min": 13,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Patate lesse schiacciate",
+        "qta": 200,
+        "unita": "g"
+      },
+      {
+        "nome": "Uova",
+        "qta": 1,
+        "unita": "pz"
+      },
+      {
+        "nome": "Pangrattato",
+        "qta": 40,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO spray",
+        "qta": 5,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 2,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Mescola tonno sgocciolato, patate lesse, uovo, prezzemolo e sale.",
+      "Forma le polpette, passale nel pangrattato e spruzza d'olio.",
+      "Cuoci a 185 °C girandole delicatamente a metà cottura."
+    ]
+  },
+  {
+    "id": "verdure_01",
+    "nome": "Verdure grigliate miste",
+    "ingrediente_chiave": "Verdure miste",
+    "programma": "Verdure",
+    "peso_base_g": 400,
+    "peso_max_g": 900,
+    "temp_c": 180,
+    "tempo_base_min": 14,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 15,
+        "unita": "ml"
+      },
+      {
+        "nome": "Origano secco",
+        "qta": 2,
+        "unita": "g"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 4,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia zucchine, peperoni e melanzane a cubetti regolari.",
+      "Condisci in una ciotola con olio, origano e sale.",
+      "Cuoci a 180 °C scuotendo il cestello a metà cottura."
+    ]
+  },
+  {
+    "id": "verdure_02",
+    "nome": "Broccoli o Cavolfiori croccanti",
+    "ingrediente_chiave": "Broccoli / Cavolfiore",
+    "programma": "Verdure",
+    "peso_base_g": 350,
+    "peso_max_g": 800,
+    "temp_c": 180,
+    "tempo_base_min": 13,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 12,
+        "unita": "ml"
+      },
+      {
+        "nome": "Aglio in polvere",
+        "qta": 2,
+        "unita": "g"
+      },
+      {
+        "nome": "Parmigiano (opzionale)",
+        "qta": 15,
+        "unita": "g"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Dividi in cimette piccole, lavale e asciugale benissimo.",
+      "Condisci con olio, aglio in polvere e sale.",
+      "Cuoci a 180 °C scuotendo a metà tempo (aggiungi il parmigiano negli ultimi 2 minuti)."
+    ]
+  },
+  {
+    "id": "verdure_03",
+    "nome": "Finocchi gratinati",
+    "ingrediente_chiave": "Finocchi",
+    "programma": "Verdure",
+    "peso_base_g": 400,
+    "peso_max_g": 850,
+    "temp_c": 180,
+    "tempo_base_min": 16,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Pangrattato",
+        "qta": 25,
+        "unita": "g"
+      },
+      {
+        "nome": "Parmigiano grattugiato",
+        "qta": 25,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO",
+        "qta": 15,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia i finocchi a spicchi sottili e condiscili in una ciotola con olio, pangrattato, parmigiano e sale.",
+      "Disponi nel cestello e cuoci a 180 °C scuotendo delicatamente a metà tempo."
+    ]
+  },
+  {
+    "id": "verdure_04",
+    "nome": "Zucca arrosto al rosmarino",
+    "ingrediente_chiave": "Zucca",
+    "programma": "Verdure",
+    "peso_base_g": 400,
+    "peso_max_g": 950,
+    "temp_c": 185,
+    "tempo_base_min": 16,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 12,
+        "unita": "ml"
+      },
+      {
+        "nome": "Rosmarino",
+        "qta": 3,
+        "unita": "g"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 4,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia la zucca pulita a cubetti di circa 2 cm.",
+      "Condisci con olio, rosmarino, sale e pepe.",
+      "Cuoci a 185 °C scuotendo il cestello ogni 6 minuti."
+    ]
+  },
+  {
+    "id": "verdure_05",
+    "nome": "Peperoni arrostiti da spellare",
+    "ingrediente_chiave": "Peperoni",
+    "programma": "Verdure",
+    "peso_base_g": 450,
+    "peso_max_g": 900,
+    "temp_c": 200,
+    "tempo_base_min": 19,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [],
+    "procedura": [
+      "Lava i peperoni interi e inseriscili direttamente nel cestello.",
+      "Cuoci a 200 °C girandoli ogni 6-7 minuti finché la pelle non è abbrustolita.",
+      "Chiudili subito in un sacchetto per alimenti per 10 minuti per spellarli facilmente."
+    ]
+  },
+  {
+    "id": "verdure_06",
+    "nome": "Asparagi arrosto",
+    "ingrediente_chiave": "Asparagi",
+    "programma": "Verdure",
+    "peso_base_g": 300,
+    "peso_max_g": 650,
+    "temp_c": 185,
+    "tempo_base_min": 9,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Elimina la parte finale legnosa degli asparagi.",
+      "Condisci con olio e sale e disponi sulla griglia.",
+      "Cuoci a 185 °C scuotendo a metà tempo."
+    ]
+  },
+  {
+    "id": "verdure_07",
+    "nome": "Funghi champignon ripieni",
+    "ingrediente_chiave": "Funghi champignon",
+    "programma": "Verdure",
+    "peso_base_g": 350,
+    "peso_max_g": 650,
+    "temp_c": 180,
+    "tempo_base_min": 13,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Pangrattato",
+        "qta": 30,
+        "unita": "g"
+      },
+      {
+        "nome": "Parmigiano grattugiato",
+        "qta": 20,
+        "unita": "g"
+      },
+      {
+        "nome": "Prezzemolo e aglio tritati",
+        "qta": 5,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO",
+        "qta": 10,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Togli i gambi ai funghi, tritali e mescolali con pangrattato, parmigiano, prezzemolo, olio e sale.",
+      "Farcisci le cappelle e disponile sulla griglia senza sovrapporle.",
+      "Cuoci a 180 °C senza girarli."
+    ]
+  },
+  {
+    "id": "pizza_01",
+    "nome": "Pizza fatta in casa o base pronta",
+    "ingrediente_chiave": "Impasto pizza",
+    "programma": "Pizza",
+    "peso_base_g": 250,
+    "peso_max_g": 350,
+    "temp_c": 190,
+    "tempo_base_min": 9,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Passata di pomodoro",
+        "qta": 80,
+        "unita": "g"
+      },
+      {
+        "nome": "Mozzarella ben scolata",
+        "qta": 100,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO",
+        "qta": 5,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Stendi l'impasto a un diametro massimo di 22-24 cm e condisci con il pomodoro.",
+      "Cuoci a 190 °C per 5 minuti.",
+      "Aggiungi la mozzarella ben asciutta e completa la cottura per altri 3-4 minuti."
+    ]
+  },
+  {
+    "id": "pizza_02",
+    "nome": "Pizzette di pasta sfoglia",
+    "ingrediente_chiave": "Pasta sfoglia",
+    "programma": "Pizza",
+    "peso_base_g": 230,
+    "peso_max_g": 300,
+    "temp_c": 185,
+    "tempo_base_min": 9,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Passata di pomodoro",
+        "qta": 70,
+        "unita": "g"
+      },
+      {
+        "nome": "Mozzarella a cubetti",
+        "qta": 80,
+        "unita": "g"
+      },
+      {
+        "nome": "Origano",
+        "qta": 2,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Ritaglia dei dischetti dalla pasta sfoglia e disponili sulla griglia.",
+      "Farcisci con pomodoro, mozzarella e origano.",
+      "Cuoci a 185 °C finché i bordi sono gonfi e dorati."
+    ]
+  },
+  {
+    "id": "pizza_03",
+    "nome": "Focaccia morbida al rosmarino",
+    "ingrediente_chiave": "Impasto focaccia",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 300,
+    "peso_max_g": 450,
+    "temp_c": 180,
+    "tempo_base_min": 14,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 15,
+        "unita": "ml"
+      },
+      {
+        "nome": "Acqua",
+        "qta": 15,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale grosso e rosmarino",
+        "qta": 4,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Stendi l'impasto in una teglia rotonda unta adatta al cestello.",
+      "Crea i classici buchi con le dita, spennella con emulsione di acqua e olio, aggiungi sale grosso e rosmarino.",
+      "Cuoci a 180 °C (capovolgi gli ultimi 3 minuti per dorare la base)."
+    ]
+  },
+  {
+    "id": "uova_01",
+    "nome": "Uova sode (senza acqua)",
+    "ingrediente_chiave": "Uova",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 240,
+    "peso_max_g": 600,
+    "temp_c": 130,
+    "tempo_base_min": 15,
+    "coeff_tempo": 0.1,
+    "ingredienti_secondari": [],
+    "procedura": [
+      "Appoggia le uova intere a temperatura ambiente direttamente sulla griglia (240 g = circa 4 uova).",
+      "Cuoci a 130 °C per 15 minuti (riduci a 10-11 minuti per tuorlo barzotto).",
+      "Immergile subito in acqua fredda per 5 minuti prima di sgusciarle."
+    ]
+  },
+  {
+    "id": "uova_02",
+    "nome": "Frittata alle verdure in teglia",
+    "ingrediente_chiave": "Uova per frittata",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 240,
+    "peso_max_g": 480,
+    "temp_c": 165,
+    "tempo_base_min": 14,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Verdure già cotte (zucchine/spinaci)",
+        "qta": 150,
+        "unita": "g"
+      },
+      {
+        "nome": "Parmigiano grattugiato",
+        "qta": 30,
+        "unita": "g"
+      },
+      {
+        "nome": "Sale e pepe",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Sbatti le uova con parmigiano, sale, pepe e le verdure cotte.",
+      "Versa in una piccola tortiera antiaderente o in silicone inserita nel cestello.",
+      "Cuoci a 165 °C finché la superficie è ben rappresa."
+    ]
+  },
+  {
+    "id": "toast_01",
+    "nome": "Toast filante prosciutto e formaggio",
+    "ingrediente_chiave": "Pancarre",
+    "programma": "Pizza",
+    "peso_base_g": 150,
+    "peso_max_g": 300,
+    "temp_c": 180,
+    "tempo_base_min": 6,
+    "coeff_tempo": 0.15,
+    "ingredienti_secondari": [
+      {
+        "nome": "Prosciutto cotto",
+        "qta": 80,
+        "unita": "g"
+      },
+      {
+        "nome": "Formaggio filante a fette",
+        "qta": 60,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Farcisci le fette di pancarré e fermale al centro con uno stecchino (evita che la ventola sollevi il pane).",
+      "Cuoci a 180 °C girando il toast dopo 3 minuti."
+    ]
+  },
+  {
+    "id": "dolci_01",
+    "nome": "Muffin alle gocce di cioccolato",
+    "ingrediente_chiave": "Impasto muffin (farina)",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 150,
+    "peso_max_g": 250,
+    "temp_c": 160,
+    "tempo_base_min": 15,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Zucchero",
+        "qta": 80,
+        "unita": "g"
+      },
+      {
+        "nome": "Uova",
+        "qta": 1,
+        "unita": "pz"
+      },
+      {
+        "nome": "Latte",
+        "qta": 60,
+        "unita": "ml"
+      },
+      {
+        "nome": "Olio di semi",
+        "qta": 50,
+        "unita": "ml"
+      },
+      {
+        "nome": "Gocce di cioccolato",
+        "qta": 50,
+        "unita": "g"
+      },
+      {
+        "nome": "Lievito per dolci",
+        "qta": 6,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Mescola gli ingredienti liquidi con lo zucchero, poi incorpora farina, lievito e gocce di cioccolato.",
+      "Riempi 6 pirottini in silicone rigido per 2/3 e disponili sulla griglia.",
+      "Cuoci a 160 °C senza aprire il cestello nei primi 10 minuti."
+    ]
+  },
+  {
+    "id": "dolci_02",
+    "nome": "Tortino al cioccolato dal cuore caldo",
+    "ingrediente_chiave": "Cioccolato fondente",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 100,
+    "peso_max_g": 200,
+    "temp_c": 180,
+    "tempo_base_min": 9,
+    "coeff_tempo": 0.15,
+    "ingredienti_secondari": [
+      {
+        "nome": "Burro",
+        "qta": 80,
+        "unita": "g"
+      },
+      {
+        "nome": "Uova",
+        "qta": 2,
+        "unita": "pz"
+      },
+      {
+        "nome": "Zucchero",
+        "qta": 60,
+        "unita": "g"
+      },
+      {
+        "nome": "Farina 00",
+        "qta": 30,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Sciogli cioccolato fondente e burro, poi incorpora uova, zucchero e farina.",
+      "Versa in pirottini di alluminio imburrati e infarinati.",
+      "Cuoci a 180 °C per 9 minuti esatti e sforna subito per mantenere il cuore morbido."
+    ]
+  },
+  {
+    "id": "dolci_03",
+    "nome": "Mele cotte alla cannella",
+    "ingrediente_chiave": "Mele",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 350,
+    "peso_max_g": 800,
+    "temp_c": 175,
+    "tempo_base_min": 16,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Zucchero di canna",
+        "qta": 15,
+        "unita": "g"
+      },
+      {
+        "nome": "Uvetta",
+        "qta": 15,
+        "unita": "g"
+      },
+      {
+        "nome": "Cannella in polvere",
+        "qta": 2,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Togli il torsolo alle mele senza forare il fondo.",
+      "Riempi l'incavo con zucchero di canna, uvetta e cannella.",
+      "Cuoci a 175 °C finché la polpa diventa tenera."
+    ]
+  },
+  {
+    "id": "dolci_04",
+    "nome": "Cornetti sfogliati (freschi o surgelati)",
+    "ingrediente_chiave": "Cornetti",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 240,
+    "peso_max_g": 400,
+    "temp_c": 165,
+    "tempo_base_min": 11,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Latte per spennellare",
+        "qta": 10,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Disponi i cornetti distanziati sulla griglia e spennella la superficie con poco latte.",
+      "Cuoci a 165 °C (se surgelati aggiungi 3 minuti)."
+    ]
+  },
+  {
+    "id": "dolci_05",
+    "nome": "Biscotti cookies con gocce di cioccolato",
+    "ingrediente_chiave": "Farina per cookies",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 150,
+    "peso_max_g": 250,
+    "temp_c": 160,
+    "tempo_base_min": 10,
+    "coeff_tempo": 0.15,
+    "ingredienti_secondari": [
+      {
+        "nome": "Burro morbido",
+        "qta": 70,
+        "unita": "g"
+      },
+      {
+        "nome": "Zucchero di canna",
+        "qta": 70,
+        "unita": "g"
+      },
+      {
+        "nome": "Uova",
+        "qta": 1,
+        "unita": "pz"
+      },
+      {
+        "nome": "Gocce di cioccolato",
+        "qta": 60,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Lavora burro e zucchero, aggiungi uovo, farina e gocce di cioccolato.",
+      "Forma palline leggermente schiacciate su carta forno forata lasciando spazio tra loro.",
+      "Cuoci a 160 °C per 10 minuti (si induriranno raffreddandosi)."
+    ]
+  },
+  {
+    "id": "dolci_06",
+    "nome": "Banana bread in stampo piccolo",
+    "ingrediente_chiave": "Banane mature",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 200,
+    "peso_max_g": 350,
+    "temp_c": 160,
+    "tempo_base_min": 28,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Farina 00",
+        "qta": 150,
+        "unita": "g"
+      },
+      {
+        "nome": "Uova",
+        "qta": 1,
+        "unita": "pz"
+      },
+      {
+        "nome": "Zucchero",
+        "qta": 60,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio di semi",
+        "qta": 50,
+        "unita": "ml"
+      },
+      {
+        "nome": "Lievito per dolci",
+        "qta": 8,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Schiaccia le banane e mescolale con uovo, zucchero, olio, farina e lievito.",
+      "Versa in uno stampo piccolo adatto al cestello e cuoci a 160 °C.",
+      "Fai la prova stecchino prima di sfornare."
+    ]
+  },
+  {
+    "id": "extra_01",
+    "nome": "Chips di mele essiccate",
+    "ingrediente_chiave": "Mele da essiccare",
+    "programma": "Essiccazione",
+    "peso_base_g": 300,
+    "peso_max_g": 500,
+    "temp_c": 60,
+    "tempo_base_min": 300,
+    "coeff_tempo": 0.15,
+    "ingredienti_secondari": [
+      {
+        "nome": "Cannella in polvere",
+        "qta": 2,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia le mele a fettine sottilissime (1-2 mm) con una mandolina.",
+      "Disponile sulla griglia senza sovrapporle e spolvera con cannella.",
+      "Avvia il programma Essiccazione a 60 °C per 5 ore (300 min)."
+    ]
+  },
+  {
+    "id": "extra_02",
+    "nome": "Erbe aromatiche essiccate",
+    "ingrediente_chiave": "Erbe aromatiche fresche",
+    "programma": "Essiccazione",
+    "peso_base_g": 100,
+    "peso_max_g": 200,
+    "temp_c": 45,
+    "tempo_base_min": 150,
+    "coeff_tempo": 0.15,
+    "ingredienti_secondari": [],
+    "procedura": [
+      "Lava e asciuga perfettamente rosmarino, salvia o origano.",
+      "Disponi sulla griglia e avvia la modalità Essiccazione a 45 °C per circa 2,5 ore (150 min) finché non si sbriciolano al tatto."
+    ]
+  },
+  {
+    "id": "extra_03",
+    "nome": "Pomodorini confit semi-secchi",
+    "ingrediente_chiave": "Pomodorini datterini",
+    "programma": "Essiccazione",
+    "peso_base_g": 300,
+    "peso_max_g": 600,
+    "temp_c": 70,
+    "tempo_base_min": 150,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 15,
+        "unita": "ml"
+      },
+      {
+        "nome": "Zucchero",
+        "qta": 5,
+        "unita": "g"
+      },
+      {
+        "nome": "Origano e sale",
+        "qta": 4,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia i pomodorini a metà e disponili sulla griglia con il taglio verso l'alto.",
+      "Condisci con olio, un pizzico di zucchero, sale e origano.",
+      "Cuoci a 70 °C per circa 2,5 ore (150 min)."
+    ]
+  },
+  {
+    "id": "extra_04",
+    "nome": "Rigenerare pane raffermo o pizza avanzata",
+    "ingrediente_chiave": "Pane raffermo / Pizza",
+    "programma": "Pizza",
+    "peso_base_g": 200,
+    "peso_max_g": 500,
+    "temp_c": 160,
+    "tempo_base_min": 4,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [],
+    "procedura": [
+      "Inumidisci leggermente la crosta del pane con le dita bagnate d'acqua.",
+      "Scalda a 160 °C per 3-4 minuti: tornerà fragrante come appena sfornato."
+    ]
+  }
+]
