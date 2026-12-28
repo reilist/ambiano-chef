@@ -2244,7 +2244,886 @@
       "Preriscalda la friggitrice a 200 °C, disponi le cosce sulla griglia senza sovrapporle (tenendo da parte il fondo della marinatura) e cuoci per 13 minuti.",
       "Gira le cosce, spennellale con la marinatura tenuta da parte e cuoci a 200 °C per altri 12 minuti fino a doratura."
     ]
+  },
+  {
+    "id": "patate_04",
+    "nome": "Rösti di patate croccanti (ricetta libretto)",
+    "ingrediente_chiave": "Patate per rösti",
+    "programma": "Verdure",
+    "peso_base_g": 200,
+    "peso_max_g": 400,
+    "temp_c": 180,
+    "tempo_base_min": 16,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO o burro fuso",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      },
+      {
+        "nome": "Pepe nero",
+        "qta": 1,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Grattugia le patate pelate a julienne grossa, strizzale benissimo in un canovaccio pulito per eliminare l'acqua e condiscile con sale, pepe e olio.",
+      "Forma dei dischi compatti spessi circa 1-1,5 cm e adagiali sulla griglia (o su carta forno forata) senza sovrapporli.",
+      "Cuoci a 180 °C per 15-18 minuti senza girarli (come indicato nella tabella ufficiale) finché risultano ben dorati."
+    ]
+  },
+  {
+    "id": "patate_05",
+    "nome": "Gratin di patate cremoso in teglia (ricetta libretto)",
+    "ingrediente_chiave": "Patate a fette sottili",
+    "programma": "Patatine fritte",
+    "peso_base_g": 500,
+    "peso_max_g": 800,
+    "temp_c": 200,
+    "tempo_base_min": 22,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Panna fresca liquida o besciamella",
+        "qta": 120,
+        "unita": "ml"
+      },
+      {
+        "nome": "Parmigiano Reggiano grattugiato",
+        "qta": 40,
+        "unita": "g"
+      },
+      {
+        "nome": "Noce moscata e sale",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Affetta le patate molto sottilmente (2-3 mm) con una mandolina e mescolale con panna, metà parmigiano, sale e noce moscata.",
+      "Trasferisci in una pirofila adatta al cestello, livella e spolvera con il parmigiano rimanente.",
+      "Cuoci a 200 °C per 20-25 minuti mescolando delicatamente a metà cottura (o coprendo con alluminio ben fissato i primi 12 minuti se la superficie dora troppo)."
+    ]
+  },
+  {
+    "id": "carne_10",
+    "nome": "Cotoletta di maiale dorata (ricetta libretto)",
+    "ingrediente_chiave": "Braciole / Cotolette di maiale",
+    "programma": "Carne / Bistecca",
+    "peso_base_g": 300,
+    "peso_max_g": 600,
+    "temp_c": 190,
+    "tempo_base_min": 13,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Pangrattato",
+        "qta": 50,
+        "unita": "g"
+      },
+      {
+        "nome": "Uova",
+        "qta": 1,
+        "unita": "pz"
+      },
+      {
+        "nome": "Olio EVO spray",
+        "qta": 10,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 4,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Preriscalda la friggitrice a 190 °C (come raccomandato dal libretto per la cotoletta di maiale).",
+      "Passa le cotolette nell'uovo sbattuto con sale e poi nel pangrattato premendo bene per farlo aderire.",
+      "Spruzza entrambi i lati con olio EVO, disponi sulla griglia senza sovrapporle e cuoci a 190 °C per 10-15 minuti girandole a metà cottura."
+    ]
+  },
+  {
+    "id": "carne_11",
+    "nome": "Bacon croccante (programma dedicato)",
+    "ingrediente_chiave": "Bacon a fette",
+    "programma": "Bacon",
+    "peso_base_g": 150,
+    "peso_max_g": 300,
+    "temp_c": 180,
+    "tempo_base_min": 10,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [],
+    "procedura": [
+      "Disponi le fette di bacon sulla griglia in un unico strato senza sovrapporle (evita quantità eccessive per non produrre fumo bianco).",
+      "Avvia il programma preimpostato Bacon a 180 °C per 10 minuti.",
+      "Controlla a 8 minuti per scegliere il grado di croccantezza desiderato e scola su carta assorbente."
+    ]
+  },
+  {
+    "id": "snack_12",
+    "nome": "Involtini primavera croccanti (ricetta libretto)",
+    "ingrediente_chiave": "Involtini primavera",
+    "programma": "Surgelati",
+    "peso_base_g": 300,
+    "peso_max_g": 500,
+    "temp_c": 200,
+    "tempo_base_min": 9,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO spray (opzionale)",
+        "qta": 5,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Disponi gli involtini primavera (freschi o surgelati, senza ghiaccio superficiale) sulla griglia ben distanziati.",
+      "Spruzza leggermente con olio per una doratura uniforme.",
+      "Cuoci a 200 °C per 8-10 minuti girandoli a metà cottura."
+    ]
+  },
+  {
+    "id": "snack_13",
+    "nome": "Formaggio da forno impanato filante (ricetta libretto)",
+    "ingrediente_chiave": "Tomini o camembert da impanare",
+    "programma": "Surgelati",
+    "peso_base_g": 250,
+    "peso_max_g": 400,
+    "temp_c": 180,
+    "tempo_base_min": 9,
+    "coeff_tempo": 0.15,
+    "ingredienti_secondari": [
+      {
+        "nome": "Uova",
+        "qta": 1,
+        "unita": "pz"
+      },
+      {
+        "nome": "Pangrattato",
+        "qta": 40,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO spray",
+        "qta": 5,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Passa le forme di formaggio (es. tomini, camembert o scamorzine) nell'uovo sbattuto e poi nel pangrattato (ripeti la panatura due volte per sigillare bene).",
+      "Adagia su carta forno forata nella griglia e spruzza con olio.",
+      "Cuoci a 180 °C per 8-10 minuti senza girarli."
+    ]
+  },
+  {
+    "id": "extra_07",
+    "nome": "Pane fatto in casa in cassetta (ricetta libretto)",
+    "ingrediente_chiave": "Impasto per pane lievitato",
+    "programma": "Pane",
+    "peso_base_g": 500,
+    "peso_max_g": 1100,
+    "temp_c": 160,
+    "tempo_base_min": 25,
+    "coeff_tempo": 0.4,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO per lo stampo",
+        "qta": 5,
+        "unita": "ml"
+      },
+      {
+        "nome": "Latte o acqua per spennellare",
+        "qta": 10,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Sistema l'impasto già lievitato in uno stampo da plumcake o teglia adatta al cestello leggermente unta (lascia spazio in alto per la crescita).",
+      "Spennella la superficie con poco latte o acqua.",
+      "Cuoci a 160 °C (o tra 120 e 160 °C per pagnotte grandi fino a 1100 g, prolungando fino a 45-55 min) senza girare."
+    ]
+  },
+  {
+    "id": "extra_08",
+    "nome": "Ananas e fragole essiccati (ricetta libretto)",
+    "ingrediente_chiave": "Ananas / Fragole freschi",
+    "programma": "Essiccazione",
+    "peso_base_g": 300,
+    "peso_max_g": 500,
+    "temp_c": 60,
+    "tempo_base_min": 420,
+    "coeff_tempo": 0.15,
+    "ingredienti_secondari": [],
+    "procedura": [
+      "Taglia l'ananas a fette di circa 10 mm oppure dimezza le fragole ben asciutte.",
+      "Disponi la frutta sulla griglia in un unico strato senza sovrapporla.",
+      "Avvia il programma Essiccazione a 60 °C per 6-8 ore (360-480 min), poi lascia raffreddare prima di conservare in barattolo ermetico."
+    ]
+  },
+  {
+    "id": "extra_09",
+    "nome": "Scongelamento rapido carne o pesce",
+    "ingrediente_chiave": "Carne / Pesce surgelati",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 350,
+    "peso_max_g": 600,
+    "temp_c": 80,
+    "tempo_base_min": 12,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [],
+    "procedura": [
+      "Rimuovi eventuali cristalli di ghiaccio superficiali e adagia la carne o il pesce sulla griglia.",
+      "Imposta manualmente 80 °C per 10-15 minuti, girando e separando eventuali fette ogni 4-5 minuti.",
+      "Appena scongelato al centro, procedi immediatamente con la cottura vera e propria (non ricongelare)."
+    ]
+  },
+  {
+    "id": "extra_10",
+    "nome": "Mantenimento in caldo piatti pronti",
+    "ingrediente_chiave": "Pietanze già cotte",
+    "programma": "Mantenimento in caldo",
+    "peso_base_g": 400,
+    "peso_max_g": 800,
+    "temp_c": 60,
+    "tempo_base_min": 20,
+    "coeff_tempo": 0.1,
+    "ingredienti_secondari": [],
+    "procedura": [
+      "Inserisci gli alimenti già cotti nell'inserto (2).",
+      "Premi Start/Stop, seleziona l'icona Mantenimento in caldo (temperatura fissa a 60 °C) e regola il timer fino a un massimo di 60 minuti.",
+      "Avvia con Start/Stop: l'apparecchio emetterà 3 bip brevi allo scadere del tempo."
+    ]
+  },
+  {
+    "id": "primi_01",
+    "nome": "Lasagne monoporzione gratinate",
+    "ingrediente_chiave": "Sfoglie per lasagne fresche",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 350,
+    "peso_max_g": 700,
+    "temp_c": 175,
+    "tempo_base_min": 18,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Ragù alla bolognese pronto",
+        "qta": 180,
+        "unita": "g"
+      },
+      {
+        "nome": "Besciamella",
+        "qta": 120,
+        "unita": "g"
+      },
+      {
+        "nome": "Parmigiano Reggiano grattugiato",
+        "qta": 30,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Alterna in una pirofila adatta al cestello strati di sfoglia fresca, ragù, besciamella e parmigiano (max 3-4 strati).",
+      "Copri la teglia con alluminio ben rincalzato sui bordi e cuoci a 175 °C per 12 minuti.",
+      "Rimuovi l'alluminio e prosegui la cottura per altri 6 minuti fino a gratinatura dorata."
+    ]
+  },
+  {
+    "id": "primi_02",
+    "nome": "Pasta al forno pasticciata croccante",
+    "ingrediente_chiave": "Pasta corta già lessata al dente",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 300,
+    "peso_max_g": 600,
+    "temp_c": 185,
+    "tempo_base_min": 12,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Sugo di pomodoro o ragù",
+        "qta": 150,
+        "unita": "g"
+      },
+      {
+        "nome": "Mozzarella a cubetti ben scolata",
+        "qta": 80,
+        "unita": "g"
+      },
+      {
+        "nome": "Parmigiano grattugiato",
+        "qta": 25,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Condisci la pasta scolata molto al dente con sugo, mozzarella e metà parmigiano.",
+      "Trasferisci in una teglia adatta al cestello, spolvera con il parmigiano restante e un filo d'olio.",
+      "Cuoci a 185 °C per 12 minuti finché si forma una crosticina dorata in superficie."
+    ]
+  },
+  {
+    "id": "primi_03",
+    "nome": "Gnocchi alla sorrentina filanti in teglia",
+    "ingrediente_chiave": "Gnocchi di patate freschi",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 350,
+    "peso_max_g": 650,
+    "temp_c": 190,
+    "tempo_base_min": 11,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Passata di pomodoro condita",
+        "qta": 160,
+        "unita": "g"
+      },
+      {
+        "nome": "Mozzarella fiordilatte asciutta",
+        "qta": 90,
+        "unita": "g"
+      },
+      {
+        "nome": "Parmigiano e basilico",
+        "qta": 25,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Mescola gli gnocchi crudi direttamente con la passata di pomodoro calda, metà mozzarella e parmigiano.",
+      "Versa in una pirofila adatta al cestello e distribuisci sopra la mozzarella restante.",
+      "Cuoci a 190 °C per 10-12 minuti finché il formaggio è fuso e dorato, poi aggiungi basilico fresco."
+    ]
+  },
+  {
+    "id": "primi_04",
+    "nome": "Cannelloni ricotta e spinaci gratinati",
+    "ingrediente_chiave": "Cannelloni ripieni freschi",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 350,
+    "peso_max_g": 700,
+    "temp_c": 175,
+    "tempo_base_min": 18,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Passata di pomodoro o besciamella",
+        "qta": 180,
+        "unita": "g"
+      },
+      {
+        "nome": "Parmigiano grattugiato",
+        "qta": 30,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Stendi un velo di besciamella o passata sul fondo di una teglia adatta al cestello, sistema i cannelloni in un solo strato e coprili con il condimento restante e parmigiano.",
+      "Copri con foglio di alluminio ben fissato ai bordi e cuoci a 175 °C per 13 minuti.",
+      "Togli l'alluminio e gratina per altri 5 minuti."
+    ]
+  },
+  {
+    "id": "pesce_10",
+    "nome": "Filetto di salmone croccante miele e senape",
+    "ingrediente_chiave": "Filetto di salmone",
+    "programma": "Pesce",
+    "peso_base_g": 300,
+    "peso_max_g": 600,
+    "temp_c": 185,
+    "tempo_base_min": 11,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Miele millefiori",
+        "qta": 12,
+        "unita": "g"
+      },
+      {
+        "nome": "Senape delicata",
+        "qta": 10,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO e sale",
+        "qta": 8,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Emulsiona miele, senape, olio e un pizzico di sale.",
+      "Adagia i tranci di salmone sulla griglia con la pelle verso il basso e spennella la superficie con la glassa.",
+      "Cuoci a 185 °C per 10-12 minuti senza girarli."
+    ]
+  },
+  {
+    "id": "pesce_11",
+    "nome": "Polpette di tonno e patate leggere",
+    "ingrediente_chiave": "Tonno sott'olio sgocciolato",
+    "programma": "Pesce",
+    "peso_base_g": 240,
+    "peso_max_g": 480,
+    "temp_c": 190,
+    "tempo_base_min": 12,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Patate lesse schiacciate",
+        "qta": 200,
+        "unita": "g"
+      },
+      {
+        "nome": "Uova",
+        "qta": 1,
+        "unita": "pz"
+      },
+      {
+        "nome": "Pangrattato",
+        "qta": 40,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO spray",
+        "qta": 8,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Amalgama tonno ben sgocciolato, patate lesse schiacciate, uovo, prezzemolo e metà pangrattato.",
+      "Forma delle polpette, passale nel pangrattato rimanente, disponile sulla griglia e spruzza d'olio.",
+      "Cuoci a 190 °C per 12 minuti scuotendo o girando a metà cottura."
+    ]
+  },
+  {
+    "id": "pesce_12",
+    "nome": "Anelli di calamari dorati e croccanti",
+    "ingrediente_chiave": "Anelli di calamari puliti",
+    "programma": "Pesce",
+    "peso_base_g": 350,
+    "peso_max_g": 650,
+    "temp_c": 200,
+    "tempo_base_min": 10,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Semola rimacinata o pangrattato fine",
+        "qta": 50,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO spray",
+        "qta": 12,
+        "unita": "ml"
+      },
+      {
+        "nome": "Sale fino",
+        "qta": 3,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Asciuga benissimo gli anelli di calamari con carta da cucina, poi passali nella semola rimacinata eliminando l'eccesso.",
+      "Disponi sulla griglia senza sovrapporli e spruzza generosamente con olio EVO.",
+      "Cuoci a 200 °C per 9-11 minuti scuotendo il cestello a metà tempo, poi sala subito."
+    ]
+  },
+  {
+    "id": "pesce_13",
+    "nome": "Orata o Branzino intero alle erbe",
+    "ingrediente_chiave": "Orata o branzino pulito",
+    "programma": "Pesce",
+    "peso_base_g": 450,
+    "peso_max_g": 800,
+    "temp_c": 180,
+    "tempo_base_min": 16,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Limone a fette",
+        "qta": 30,
+        "unita": "g"
+      },
+      {
+        "nome": "Prezzemolo e aglio",
+        "qta": 5,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO e sale",
+        "qta": 10,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Farcisci la pancia del pesce pulito con fettine di limone, prezzemolo, aglio e sale.",
+      "Pratica due tagli leggeri sul dorso, spennella con olio e adagia su carta forno forata nella griglia.",
+      "Cuoci a 180 °C per 15-18 minuti (gira delicatamente a metà tempo solo se il pesce supera i 500 g)."
+    ]
+  },
+  {
+    "id": "pesce_14",
+    "nome": "Code di mazzancolle in crosta di panko",
+    "ingrediente_chiave": "Code di mazzancolle sgusciate",
+    "programma": "Gamberetti",
+    "peso_base_g": 300,
+    "peso_max_g": 600,
+    "temp_c": 190,
+    "tempo_base_min": 8,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Pangrattato panko",
+        "qta": 45,
+        "unita": "g"
+      },
+      {
+        "nome": "Albume d'uovo",
+        "qta": 30,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO spray",
+        "qta": 10,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Passa le mazzancolle asciutte prima nell'albume leggermente sbattuto e poi nel panko salato.",
+      "Disponi sulla griglia ben distanziate e spruzza con olio EVO.",
+      "Cuoci a 190 °C per 8 minuti girandole a metà cottura."
+    ]
+  },
+  {
+    "id": "pollo_07",
+    "nome": "Alette di pollo glassate in salsa barbecue",
+    "ingrediente_chiave": "Alette di pollo",
+    "programma": "Pollo",
+    "peso_base_g": 500,
+    "peso_max_g": 900,
+    "temp_c": 195,
+    "tempo_base_min": 20,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Salsa barbecue",
+        "qta": 50,
+        "unita": "g"
+      },
+      {
+        "nome": "Paprika dolce e aglio in polvere",
+        "qta": 5,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO e sale",
+        "qta": 10,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Condisci le alette di pollo asciutte con olio, sale, paprika e aglio in polvere.",
+      "Cuoci a 195 °C per 15 minuti scuotendo il cestello a metà.",
+      "Spennella le alette con la salsa barbecue e prosegui la cottura per altri 5 minuti."
+    ]
+  },
+  {
+    "id": "carne_12",
+    "nome": "Polpette al sugo morbide in teglia",
+    "ingrediente_chiave": "Carne macinata mista",
+    "programma": "Carne / Bistecca",
+    "peso_base_g": 400,
+    "peso_max_g": 750,
+    "temp_c": 180,
+    "tempo_base_min": 16,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Passata di pomodoro condita",
+        "qta": 200,
+        "unita": "g"
+      },
+      {
+        "nome": "Parmigiano e pangrattato",
+        "qta": 50,
+        "unita": "g"
+      },
+      {
+        "nome": "Uova",
+        "qta": 1,
+        "unita": "pz"
+      }
+    ],
+    "procedura": [
+      "Impasta carne macinata, uovo, parmigiano, pangrattato, prezzemolo e sale, poi forma delle polpette.",
+      "Rosola le polpette sulla griglia a 180 °C per 8 minuti.",
+      "Trasferiscile in una teglia adatta al cestello con la passata di pomodoro calda e cuoci per altri 8 minuti."
+    ]
+  },
+  {
+    "id": "carne_13",
+    "nome": "Salsicce e patate rustiche in un solo cestello",
+    "ingrediente_chiave": "Salsiccia fresca",
+    "programma": "Carne / Bistecca",
+    "peso_base_g": 400,
+    "peso_max_g": 700,
+    "temp_c": 190,
+    "tempo_base_min": 18,
+    "coeff_tempo": 0.3,
+    "ingredienti_secondari": [
+      {
+        "nome": "Patate a tocchetti",
+        "qta": 300,
+        "unita": "g"
+      },
+      {
+        "nome": "Rosmarino, olio e sale",
+        "qta": 10,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Condisci le patate a cubetti con poco olio, rosmarino e sale e inizia a cuocerle a 190 °C per 8 minuti.",
+      "Bucherella le salsicce con una forchetta, aggiungile nel cestello accanto alle patate e cuoci per altri 10 minuti girando a metà."
+    ]
+  },
+  {
+    "id": "verdure_11",
+    "nome": "Peperoni arrostiti facili da spellare",
+    "ingrediente_chiave": "Peperoni interi o a falde",
+    "programma": "Verdure",
+    "peso_base_g": 450,
+    "peso_max_g": 800,
+    "temp_c": 200,
+    "tempo_base_min": 16,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 5,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Lava e asciuga i peperoni (interi se piccoli oppure divisi a metà senza semi) e spennella leggermente la pelle con olio.",
+      "Cuoci a 200 °C per 15-18 minuti girandoli a metà finché la pelle è abbrustolita.",
+      "Chiudili in un sacchetto per alimenti o ciotola coperta per 10 minuti: si spelleranno in un attimo."
+    ]
+  },
+  {
+    "id": "verdure_12",
+    "nome": "Cime di cavolfiore speziate alla curcuma",
+    "ingrediente_chiave": "Cavolfiore a cimette",
+    "programma": "Verdure",
+    "peso_base_g": 400,
+    "peso_max_g": 800,
+    "temp_c": 185,
+    "tempo_base_min": 15,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 15,
+        "unita": "ml"
+      },
+      {
+        "nome": "Curcuma, paprika e sale",
+        "qta": 5,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Dividi il cavolfiore in cimette regolari, lavale e asciugale molto bene.",
+      "Mescola le cimette in una ciotola con olio, curcuma, paprika e sale.",
+      "Cuoci a 185 °C per 15 minuti scuotendo il cestello a metà cottura."
+    ]
+  },
+  {
+    "id": "verdure_13",
+    "nome": "Asparagi gratinati al Parmigiano",
+    "ingrediente_chiave": "Asparagi verdi puliti",
+    "programma": "Verdure",
+    "peso_base_g": 300,
+    "peso_max_g": 600,
+    "temp_c": 180,
+    "tempo_base_min": 9,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Parmigiano Reggiano grattugiato",
+        "qta": 25,
+        "unita": "g"
+      },
+      {
+        "nome": "Olio EVO e sale",
+        "qta": 10,
+        "unita": "ml"
+      }
+    ],
+    "procedura": [
+      "Elimina la parte legnosa finale degli asparagi e condiscili con olio e sale.",
+      "Disponi sulla griglia senza sovrapporli e cuoci a 180 °C per 6 minuti.",
+      "Spolvera con parmigiano grattugiato e completa per altri 3 minuti."
+    ]
+  },
+  {
+    "id": "verdure_14",
+    "nome": "Zucca a cubetti croccante al rosmarino",
+    "ingrediente_chiave": "Zucca pulita a cubetti",
+    "programma": "Verdure",
+    "peso_base_g": 450,
+    "peso_max_g": 850,
+    "temp_c": 185,
+    "tempo_base_min": 16,
+    "coeff_tempo": 0.25,
+    "ingredienti_secondari": [
+      {
+        "nome": "Olio EVO",
+        "qta": 12,
+        "unita": "ml"
+      },
+      {
+        "nome": "Rosmarino e sale fino",
+        "qta": 4,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia la polpa di zucca a cubetti regolari di circa 2 cm.",
+      "Condisci con olio, rosmarino tritato e sale.",
+      "Cuoci a 185 °C per 16 minuti scuotendo il cestello a metà cottura."
+    ]
+  },
+  {
+    "id": "dolci_10",
+    "nome": "Torta allo yogurt soffice in tortiera",
+    "ingrediente_chiave": "Farina 00 per torta",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 200,
+    "peso_max_g": 300,
+    "temp_c": 160,
+    "tempo_base_min": 28,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Yogurt bianco intero",
+        "qta": 125,
+        "unita": "g"
+      },
+      {
+        "nome": "Zucchero",
+        "qta": 120,
+        "unita": "g"
+      },
+      {
+        "nome": "Uova",
+        "qta": 2,
+        "unita": "pz"
+      },
+      {
+        "nome": "Olio di semi",
+        "qta": 60,
+        "unita": "ml"
+      },
+      {
+        "nome": "Lievito per dolci",
+        "qta": 8,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Monta uova e zucchero, poi incorpora yogurt, olio di semi e infine farina setacciata con il lievito.",
+      "Versa in una tortiera da 18-20 cm imburrata adatta al cestello.",
+      "Cuoci a 160 °C per circa 28-30 minuti (come da programma Torta del manuale) facendo la prova stecchino."
+    ]
+  },
+  {
+    "id": "dolci_11",
+    "nome": "Crostata alla marmellata in stampo piccolo",
+    "ingrediente_chiave": "Pasta frolla pronta o fatta in casa",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 250,
+    "peso_max_g": 350,
+    "temp_c": 160,
+    "tempo_base_min": 18,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Confettura a piacere",
+        "qta": 120,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Fodera uno stampo da 18 cm con la pasta frolla, bucherella il fondo e farcisci con la confettura.",
+      "Decora con le classiche strisce di frolla.",
+      "Cuoci a 160 °C per 18 minuti fino a doratura dei bordi."
+    ]
+  },
+  {
+    "id": "dolci_12",
+    "nome": "Pere cotte ripiene di cioccolato e noci",
+    "ingrediente_chiave": "Pere sode",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 350,
+    "peso_max_g": 700,
+    "temp_c": 175,
+    "tempo_base_min": 15,
+    "coeff_tempo": 0.2,
+    "ingredienti_secondari": [
+      {
+        "nome": "Cioccolato fondente a pezzetti",
+        "qta": 30,
+        "unita": "g"
+      },
+      {
+        "nome": "Gherigli di noce tritati",
+        "qta": 20,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Taglia le pere a metà, scava leggermente il torsolo centrale e riempi l'incavo con cioccolato e noci.",
+      "Disponi sulla griglia o in una piccola pirofila.",
+      "Cuoci a 175 °C per 14-16 minuti finché le pere risultano tenere."
+    ]
+  },
+  {
+    "id": "dolci_13",
+    "nome": "French toast dorati alla cannella",
+    "ingrediente_chiave": "Fette di pan brioche o pancarré spesso",
+    "programma": "Dolci / Forno",
+    "peso_base_g": 200,
+    "peso_max_g": 400,
+    "temp_c": 180,
+    "tempo_base_min": 7,
+    "coeff_tempo": 0.15,
+    "ingredienti_secondari": [
+      {
+        "nome": "Uova",
+        "qta": 1,
+        "unita": "pz"
+      },
+      {
+        "nome": "Latte",
+        "qta": 50,
+        "unita": "ml"
+      },
+      {
+        "nome": "Zucchero e cannella",
+        "qta": 15,
+        "unita": "g"
+      }
+    ],
+    "procedura": [
+      "Sbatti uovo, latte, zucchero e cannella e immergi velocemente le fette di pane su entrambi i lati.",
+      "Adagia su carta forno forata nella griglia.",
+      "Cuoci a 180 °C per 7 minuti girando le fette a metà tempo."
+    ]
   }
-
 
 ]
