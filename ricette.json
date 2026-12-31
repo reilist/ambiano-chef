@@ -3124,6 +3124,90 @@
       "Adagia su carta forno forata nella griglia.",
       "Cuoci a 180 °C per 7 minuti girando le fette a metà tempo."
     ]
-  }
+  },
+  {
+  "ricette_friggitrice_ad_aria": [
+    {
+      "id": 1,
+      "titolo": "Filetti di merluzzo Findus gratinati croccanti",
+      "categoria": "Secondi di pesce",
+      "target": "Bambini",
+      "temperatura_c": 180,
+      "tempo_min": {
+        "min": 10,
+        "max": 12
+      },
+      "preriscaldamento": false,
+      "ingredienti": [
+        {
+          "nome": "Filetti di merluzzo Findus al naturale",
+          "quantita": "q.b."
+        },
+        {
+          "nome": "Pangrattato",
+          "quantita": "3 cucchiai"
+        },
+        {
+          "nome": "Parmigiano grattugiato",
+          "quantita": "1 cucchiaio"
+        },
+        {
+          "nome": "Olio extravergine d'oliva",
+          "quantita": "q.b."
+        },
+        {
+          "nome": "Sale",
+          "quantita": "1 pizzico"
+        }
+      ],
+      "passaggi": [
+        "Scongela i filetti per 30-45 minuti (oppure 1 minuto al microonde in modalità defrost) e tamponali bene con carta assorbente.",
+        "Mescola pangrattato, parmigiano, un pizzico di sale e un filo d'olio in un piatto.",
+        "Passa i filetti nella panatura premendo leggermente per farla aderire.",
+        "Adagia i filetti nel cestello su carta forno forata, spruzza un po' d'olio e cuoci a 180°C per 10-12 minuti."
+      ],
+      "note": "Ideale per bambini: rimane morbido dentro e dorato fuori."
+    },
+    {
+      "id": 2,
+      "titolo": "Mini-cornetti salati con tacchino e parmigiano",
+      "categoria": "Antipasti e Rustici",
+      "target": "Tutti",
+      "temperatura_c": 175,
+      "tempo_min": {
+        "min": 8,
+        "max": 10
+      },
+      "preriscaldamento": false,
+      "ingredienti": [
+        {
+          "nome": "Rotolo di pasta sfoglia",
+          "quantita": "1 rotolo"
+        },
+        {
+          "nome": "Fesa di tacchino a fette",
+          "quantita": "q.b."
+        },
+        {
+          "nome": "Parmigiano grattugiato o a scaglie sottili",
+          "quantita": "q.b."
+        },
+        {
+          "nome": "Latte (per spennellare)",
+          "quantita": "1 goccio"
+        }
+      ],
+      "passaggi": [
+        "Taglia la pasta sfoglia a triangoli piccoli.",
+        "Farcisci la base di ogni triangolino con fesa di tacchino e parmigiano.",
+        "Arrotola ogni triangolo dalla base verso la punta.",
+        "Disponi i mini-cornetti ben distanziati nel cestello su carta forno forata e spennella la superficie con un goccio di latte.",
+        "Cuoci a 175°C per 8-10 minuti."
+      ],
+      "note": "Controllare già al 7° minuto. Se a fine cottura la base risulta ancora chiara, capovolgere i cornetti e cuocere per 1-2 minuti extra."
+    }
+  ]
+}
+
 
 ]
